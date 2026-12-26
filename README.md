@@ -1,7 +1,9 @@
 # 归档仓库
-由于本仓库涵盖的技术面较广、项目繁多且内容繁杂，维护成本较高，现已归档并停止更新。为保证组件的持续维护与使用，其中具有代表性的组件将拆分为独立仓库开源并持续更新：
+**由于本仓库涵盖的技术面较广、项目繁多且内容繁杂，维护成本较高，现已归档并停止更新。为保证组件的持续维护与使用，其中具有代表性的组件将拆分为独立仓库开源并持续更新：**
 
 https://github.com/zhubowen-bot/Guncat-Work-for-hmos
+
+https://github.com/zhubowen-bot/Guncat-Work-for-android
 
 https://github.com/zhubowen-bot/Guncat-Work-for-pc
 
